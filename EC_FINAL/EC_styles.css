@@ -1,0 +1,46 @@
+.s2-page {
+  min-height: 100vh;
+  margin: 0;
+  color: #fff;
+  font-size: 2.00rem;
+  font-weight: bold;
+  background-image: url('Bckgrnd.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-attachment: fixed;
+}
+
+.s2-page a {
+  color: inherit;
+}
+
+.s2-page nav a {
+  color: #12a381;
+}
+
+.s2-page header,
+.s2-page nav,
+.s2-page article,
+.s2-page footer {
+  box-sizing: border-box;
+  width: calc(100% - 2rem);
+  max-width: 60rem;
+  margin-right: auto;
+  margin-left: auto;
+  text-align: center;
+  font-style: italic;
+  color: rgb(48, 48, 66);
+}
+
+#clock {
+  color: white;
+  position: absolute;
+  top: 10px;
+  right: 50px;  
+  width: 200px;
+  height: 40px;
+  border-radius: 10px;
+  border: 3px solid white;
+  background-color: black;
+}
